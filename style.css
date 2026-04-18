@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+}
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(242, 8, 8);
+}
+a:hover {
+  color: green;
+}
+.services {
+  position: relative;
+}
+.services > ul {
+  display: none;
+  position: absolute;
+}
+.services:hover > ul {
+  display: block;
+}
+.web {
+  position: relative;
+}
+.web ul {
+  display: none;
+}
+.web:hover ul {
+  display: block;
+  position: absolute;
+  left: 100px;
+}
